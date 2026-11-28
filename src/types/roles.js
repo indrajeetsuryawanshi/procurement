@@ -1,0 +1,15 @@
+export const Roles = {
+  ADMIN: 'ADMIN',
+  PROCUREMENT_MANAGER: 'PROCUREMENT_MANAGER',
+  INSPECTION_MANAGER: 'INSPECTION_MANAGER',
+  CLIENT: 'CLIENT'
+};
+
+export const allRoles = [
+  Roles.ADMIN,
+  Roles.PROCUREMENT_MANAGER,
+  Roles.INSPECTION_MANAGER,
+  Roles.CLIENT
+];
+
+
